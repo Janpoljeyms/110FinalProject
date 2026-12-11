@@ -130,7 +130,7 @@
     {
       "title": "Student Records Viewer",
       "description": "A web interface for browsing, searching, and sorting student records with search and sort controls.",
-      "image": "images/project5.jpg",
+      "image": "image/project5.jpg",
       "technologies": [
         "HTML",
         "CSS",
@@ -141,7 +141,7 @@
     {
       "title": "Shape Area Polymorphism Demo",
       "description": "A Java program demonstrating interfaces, object instantiation, and dynamic method dispatch to calculate circle and rectangle areas.",
-      "image": "images/project7.jpg",
+      "image": "image/project7.jpg",
       "technologies": [
         "Java",
         "OOP"
@@ -151,7 +151,7 @@
     {
       "title": "Dynamic Integer Array & Sum Tool",
       "description": "A C console program using dynamic memory allocation and a switch menu to populate values and compute their sum.",
-      "image": "images/project8.jpg",
+      "image": "image/project8.jpg",
       "technologies": [
         "C",
         "Algorithms"
