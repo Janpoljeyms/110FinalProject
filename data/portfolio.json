@@ -1,0 +1,184 @@
+{
+  "personalInfo": {
+    "name": "Jhon Paul James S. Carmelotes",
+    "role": "Aspiring Legal Technology Specialist",
+    "tagline": "Blending legal thinking with information technology to solve problems in a modern, digital workplace.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Jhon Paul James S. Carmelotes wearing a white collared shirt and a cross necklace",
+    "about": "I am a hardworking, responsible and motivated student who is curious about where law and technology meet. My studies have built my critical thinking, problem-solving and communication skills, and my interest in information technology keeps me adaptable to new digital tools. I enjoy security challenges, learning how systems work, and presenting what I learn clearly.",
+    "goals": "To grow into a professional who can help organizations use technology responsibly, with a focus on digital evidence, information security and legal compliance.",
+    "email": "james09161027674@gmail.com",
+    "location": "Butuan City, Philippines",
+    "footerText": "© 2026 Jhon Paul James S. Carmelotes. All rights reserved."
+  },
+  "socialLinks": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jhon-paul-james-carmelotes-015b06441/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:james09161027674@gmail.com"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Technical Interests",
+      "items": [
+        "Digital forensics basics",
+        "Network security fundamentals",
+        "Capture The Flag (CTF) practice",
+        "HTML, CSS and JavaScript"
+      ]
+    },
+    {
+      "category": "Professional Skills",
+      "items": [
+        "Critical thinking",
+        "Problem solving",
+        "Communication",
+        "Decision making"
+      ]
+    },
+    {
+      "category": "Personal Strengths",
+      "items": [
+        "Hardworking",
+        "Fast learner",
+        "Flexible",
+        "Willing to learn"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "program": "Dean's List, 1st Semester AY 2024-2025 (GPA 1.4)",
+      "institution": "Merchant Marine Academy of Caraga, Inc.",
+      "year": "2024-2025",
+      "description": "Recognized for academic excellence with a GPA of 1.4. The certificate of recognition is shown in the Certifications section."
+    },
+    {
+      "program": "Bachelor of Science in Information Technology",
+      "institution": "Caraga State University - Main Campus",
+      "year": "2025-2028",
+      "description": "Currently in my second year, building my skills in programming, networking and information security."
+    },
+    {
+      "program": "Doctor of Law",
+      "institution": "Stanford University",
+      "year": "Goal: 2028-2031",
+      "description": "A long-term goal: advanced legal studies focused on comparative jurisprudence, legal research and regulatory reform."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Certificate of Recognition: Dean's List (GPA 1.4), AY 2024-2025",
+      "badge": "DL",
+      "image": "images/dean-list.jpg"
+    },
+    {
+      "title": "Criminal Defense Specialization (Coming Soon)",
+      "badge": "SOON",
+      "image": "images/goal-defense.jpg"
+    },
+    {
+      "title": "Admission to the Philippine Bar (Coming Soon)",
+      "badge": "SOON",
+      "image": "images/goal-bar.jpg"
+    },
+    {
+      "title": "Best Oralist Award, Moot Court (Coming Soon)",
+      "badge": "SOON",
+      "image": "images/goal-oralist.jpg"
+    },
+    {
+      "title": "Outstanding Pro Bono Service Award (Coming Soon)",
+      "badge": "SOON",
+      "image": "images/goal-probono.jpg"
+    },
+    {
+      "title": "National Association of Criminal Defense Lawyers (NACDL)",
+      "badge": "NACDL",
+      "image": "images/nacdl.jpg"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Network Setup Exercise",
+      "description": "A class exercise on basic networking: connecting devices, understanding cabling and how data moves across a small network.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "Networking",
+        "Class Exercise"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "Algorithm Exercise",
+      "description": "A class exercise on basic algorithms and problem-solving techniques.",
+      "image": "images/project4.jpg",
+      "technologies": [
+        "Networking",
+        "Class Exercise"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "Student Records Viewer",
+      "description": "A web interface for browsing, searching, and sorting student records with search and sort controls.",
+      "image": "images/project5.jpg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "Shape Area Polymorphism Demo",
+      "description": "A Java program demonstrating interfaces, object instantiation, and dynamic method dispatch to calculate circle and rectangle areas.",
+      "image": "images/project7.jpg",
+      "technologies": [
+        "Java",
+        "OOP"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "Dynamic Integer Array & Sum Tool",
+      "description": "A C console program using dynamic memory allocation and a switch menu to populate values and compute their sum.",
+      "image": "images/project8.jpg",
+      "technologies": [
+        "C",
+        "Algorithms"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "Score Array Manager",
+      "description": "A C program implementing array deletion by index, linear search, and sum calculation for score lists.",
+      "image": "images/project10.jpg",
+      "technologies": [
+        "C",
+        "Data Structures"
+      ],
+      "link": "#projects"
+    },
+    {
+      "title": "JSON-Driven Portfolio Website",
+      "description": "This website. Content lives in one JSON file and JavaScript fetches it and builds the page, so new items appear without touching the HTML.",
+      "image": "images/project2.jpg",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "#home"
+    }
+  ]
+}

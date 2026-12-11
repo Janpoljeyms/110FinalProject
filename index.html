@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio generated dynamically from a JSON file.">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="site-logo">Portfolio</a>
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">☰</button>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch between dark and light mode">Light mode</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <p id="status-banner" class="status-banner loading" role="status" aria-live="polite">Loading portfolio data...</p>
+        </div>
+
+        <section id="home" class="section hero" aria-label="Introduction">
+            <div class="container" id="hero-container"></div>
+        </section>
+
+        <section id="about" class="section alt-bg" aria-labelledby="about-heading">
+            <div class="container" id="about-container"></div>
+        </section>
+
+        <section id="education" class="section" aria-labelledby="education-heading">
+            <div class="container" id="education-container"></div>
+        </section>
+
+        <section id="certifications" class="section alt-bg" aria-labelledby="certifications-heading">
+            <div class="container" id="certifications-container"></div>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-heading">
+            <div class="container">
+                <h2 id="projects-heading">Projects</h2>
+                <div id="project-filters" class="filter-bar" role="group" aria-label="Filter projects by technology"></div>
+                <div id="projects-container" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <section id="skills" class="section alt-bg" aria-labelledby="skills-heading">
+            <div class="container">
+                <h2 id="skills-heading">Skills and Interests</h2>
+                <div id="skills-container" class="skills-grid"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading">Contact</h2>
+                <div id="contact-info"></div>
+                <nav id="social-links" class="social-links" aria-label="Social and profile links"></nav>
+
+                <form id="contact-form" class="contact-form">
+                    <label for="sender-name">Name</label>
+                    <input type="text" id="sender-name" name="name" placeholder="Your name" required>
+                    <label for="sender-email">Email</label>
+                    <input type="email" id="sender-email" name="email" placeholder="Your email" required>
+                    <label for="sender-message">Message</label>
+                    <textarea id="sender-message" name="message" rows="4" placeholder="Your message" required></textarea>
+                    <button type="submit">Send Message</button>
+                    <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer-container"></footer>
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">↑ Top</button>
+
+    <script src="js/script.js?v=3"></script>
+</body>
+</html>
